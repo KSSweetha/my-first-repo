@@ -1,1 +1,7 @@
 hello git 
+
+this is new line adding after first got add and commit 
+check status 
+now again i add a new line to this hello.txt
+
+This is second line hello how are you
